@@ -83,7 +83,7 @@ function _saveToDiskAsync(bytes, format = 'png') {
 
     const dir = Gio.File.new_for_path(GLib.build_filenamev([
         GLib.get_user_special_dir(GLib.UserDirectory.DIRECTORY_PICTURES) || GLib.get_home_dir(),
-        'Screenshots',
+        GLib.dgettext('gnome-shell', 'Screenshots'),
     ]));
 
     try {
