@@ -1,3 +1,4 @@
+import { gettext as _ } from 'resource:///org/gnome/shell/extensions/extension.js';
 import Clutter from 'gi://Clutter';
 import GObject from 'gi://GObject';
 import Gio from 'gi://Gio';
@@ -11,14 +12,14 @@ import { attachTooltip } from './tooltip.js';
 export const TRASH_BUTTON_RADIUS = 16;
 
 const COLORS = [
-    { name: 'White', hex: '#ffffff' },
-    { name: 'Black', hex: '#000000' },
-    { name: 'Red', hex: '#ff4444' },
-    { name: 'Orange', hex: '#ff8800' },
-    { name: 'Yellow', hex: '#ffdd00' },
-    { name: 'Green', hex: '#44cc44' },
-    { name: 'Blue', hex: '#4488ff' },
-    { name: 'Purple', hex: '#aa44ff' },
+    { get name() { return _('White'); }, hex: '#ffffff' },
+    { get name() { return _('Black'); }, hex: '#000000' },
+    { get name() { return _('Red'); }, hex: '#ff4444' },
+    { get name() { return _('Orange'); }, hex: '#ff8800' },
+    { get name() { return _('Yellow'); }, hex: '#ffdd00' },
+    { get name() { return _('Green'); }, hex: '#44cc44' },
+    { get name() { return _('Blue'); }, hex: '#4488ff' },
+    { get name() { return _('Purple'); }, hex: '#aa44ff' },
 ];
 
 function makeIcon(spec, extensionPath = '') {
@@ -203,7 +204,7 @@ export const Toolbar = GObject.registerClass({
         this._undoBtn.connect('clicked', () => this.emit('undo'));
         this.add_child(this._undoBtn);
 
-        attachTooltip(this._undoBtn, 'Undo');
+        attachTooltip(this._undoBtn, _('Undo'));
 
         this._clearBtn = new St.Button({
             child: makeIcon('user-trash-symbolic', this._extensionPath),
@@ -214,7 +215,7 @@ export const Toolbar = GObject.registerClass({
         this._clearBtn.connect('clicked', () => this.emit('clear'));
         this.add_child(this._clearBtn);
 
-        attachTooltip(this._clearBtn, 'Clear all');
+        attachTooltip(this._clearBtn, _('Clear all'));
     }
 
     _addSeparator() {
@@ -244,7 +245,7 @@ export const Toolbar = GObject.registerClass({
         const btn = this._toolButtons.find(b => b._toolId === 'select');
         const iconName = enabled ? 'icons/selection-opaque-3-symbolic.svg' : 'icons/display-symbolic.svg';
         btn.get_child().gicon = Gio.Icon.new_for_string(`${this._extensionPath}/${iconName}`);
-        btn._tooltip.text = enabled ? 'Crop' : 'Pick Display';
+        btn._tooltip.text = enabled ? _('Crop') : _('Pick Display');
     }
 
     scrollLineWidth(direction) {

@@ -11,6 +11,7 @@ cd "$( cd "$( dirname "$0" )" && pwd )"
 echo "Packing extension..."
 gnome-extensions pack src \
     --force \
+    --podir="../po" \
     --extra-source="LICENSE" \
     --extra-source="README.md" \
     $(find src -maxdepth 1 -name '*.js' ! -name 'extension.js' -printf '--extra-source=%f ') \

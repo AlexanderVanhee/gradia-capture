@@ -1,0 +1,230 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Gradia Capture\n"
+"PO-Revision-Date: 2026-12-31 14:00+0200\n"
+"Last-Translator: Gradia Capture contributors\n"
+"Language-Team: Finnish\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Drag to Make a Selection"
+msgstr "Valitse alue vetämällä"
+
+msgid "Extract Text"
+msgstr "Poimi teksti"
+
+msgid "Settings"
+msgstr "Asetukset"
+
+msgid "Preferences"
+msgstr "Asetukset"
+
+msgid "Support This Extension"
+msgstr "Tue laajennuksen kehitystä"
+
+msgid "If you enjoy my work, consider donating!"
+msgstr "Jos pidät työstäni, voit tukea sitä lahjoituksella."
+
+msgid "Donate"
+msgstr "Lahjoita"
+
+msgid "Text Recognition"
+msgstr "Tekstintunnistus"
+
+msgid "Gradia Installed"
+msgstr "Gradia on asennettu"
+
+msgid "OCR text extraction is available in the screenshot UI"
+msgstr "Voit poimia tekstiä suoraan kuvakaappaustyökalussa"
+
+msgid "Get the Gradia Flatpak"
+msgstr "Hanki Gradian Flatpak-versio"
+
+msgid "Install the app via Flathub to enable the OCR text extraction feature"
+msgstr "Ota tekstintunnistus käyttöön asentamalla Gradia Flathubista"
+
+msgid "Screenshot"
+msgstr "Kuvakaappaus"
+
+msgid "File Format"
+msgstr "Tiedostomuoto"
+
+msgid "Changing this may slow down saving"
+msgstr "Tiedostomuodon vaihtaminen voi hidastaa tallentamista"
+
+msgid "Disable Initial Selection"
+msgstr "Aloita ilman valintaa"
+
+msgid "Hide the default or last pre-selected area when the overlay opens"
+msgstr "Piilota oletusvalinta tai viimeksi valittu alue, kun kuvakaappaustyökalu avautuu"
+
+msgid "Include Parent Windows"
+msgstr "Sisällytä pääikkunat"
+
+msgid "Also capture parent windows when a transient window is selected"
+msgstr "Kun valitset valintaikkunan, ota myös sen pääikkuna mukaan kuvaan"
+
+msgid "Sound"
+msgstr "Ääni"
+
+msgid "Play a shutter sound effect on capture"
+msgstr "Toista suljinääni kuvakaappauksen yhteydessä"
+
+msgid "Shortcuts"
+msgstr "Pikanäppäimet"
+
+msgid "Screenshot Mode"
+msgstr "Kuvakaappaustila"
+
+msgid "Take Screenshot / Capture"
+msgstr "Ota kuvakaappaus"
+
+msgid "Copy to Clipboard"
+msgstr "Kopioi leikepöydälle"
+
+msgid "Save As…"
+msgstr "Tallenna nimellä…"
+
+msgid "Extract Text (OCR)"
+msgstr "Poimi teksti (OCR)"
+
+msgid "Area Selection"
+msgstr "Valitse alue"
+
+msgid "Screen Selection"
+msgstr "Valitse näyttö"
+
+msgid "Window Selection"
+msgstr "Valitse ikkuna"
+
+msgid "Toggle Pointer Visibility"
+msgstr "Näytä tai piilota osoitin"
+
+msgid "Toggle Screen Recording"
+msgstr "Vaihda kuvan ja videon välillä"
+
+msgid "Annotations"
+msgstr "Merkinnät"
+
+msgid "Undo Last Stroke"
+msgstr "Kumoa viimeisin merkintä"
+
+msgid "Delete Selected"
+msgstr "Poista valittu merkintä"
+
+msgid "Take a screenshot interactively"
+msgstr "Avaa kuvakaappaustyökalu"
+
+msgid "Take a screencast interactively"
+msgstr "Avaa näytön tallennustyökalu"
+
+msgid "Take a screenshot of a window"
+msgstr "Ota kuvakaappaus ikkunasta"
+
+msgid "Take a screenshot"
+msgstr "Ota kuvakaappaus"
+
+msgid "System Keybindings"
+msgstr "Järjestelmän pikanäppäimet"
+
+msgid "Configurable in Settings → Keyboard."
+msgstr "Voit muuttaa pikanäppäimiä kohdassa Asetukset → Näppäimistö."
+
+msgid "Save Screenshot As…"
+msgstr "Tallenna kuvakaappaus nimellä…"
+
+msgid "Screenshot taken"
+msgstr "Kuvakaappaus otettu"
+
+msgid "Copied!"
+msgstr "Kopioitu!"
+
+msgid "Crop"
+msgstr "Rajaus"
+
+msgid "Drag"
+msgstr "Siirto"
+
+msgid "Freehand"
+msgstr "Vapaapiirto"
+
+msgid "Rectangle"
+msgstr "Suorakulmio"
+
+msgid "Solid Rectangle"
+msgstr "Täytetty suorakulmio"
+
+msgid "Highlighter"
+msgstr "Korostuskynä"
+
+msgid "Arrow"
+msgstr "Nuoli"
+
+msgid "Text"
+msgstr "Teksti"
+
+msgid "Number Stamp"
+msgstr "Numeroleima"
+
+msgid "White"
+msgstr "Valkoinen"
+
+msgid "Black"
+msgstr "Musta"
+
+msgid "Red"
+msgstr "Punainen"
+
+msgid "Orange"
+msgstr "Oranssi"
+
+msgid "Yellow"
+msgstr "Keltainen"
+
+msgid "Green"
+msgstr "Vihreä"
+
+msgid "Blue"
+msgstr "Sininen"
+
+msgid "Purple"
+msgstr "Violetti"
+
+msgid "Undo"
+msgstr "Kumoa"
+
+msgid "Clear all"
+msgstr "Poista kaikki merkinnät"
+
+msgid "Pick Display"
+msgstr "Valitse näyttö"
+
+msgid "Crop Tool"
+msgstr "Rajaus"
+
+msgid "Drag Tool"
+msgstr "Siirto"
+
+msgid "Freehand Tool"
+msgstr "Vapaapiirto"
+
+msgid "Rectangle Tool"
+msgstr "Suorakulmio"
+
+msgid "Solid Rectangle Tool"
+msgstr "Täytetty suorakulmio"
+
+msgid "Highlighter Tool"
+msgstr "Korostuskynä"
+
+msgid "Arrow Tool"
+msgstr "Nuoli"
+
+msgid "Text Tool"
+msgstr "Teksti"
+
+msgid "Number Stamp Tool"
+msgstr "Numeroleima"

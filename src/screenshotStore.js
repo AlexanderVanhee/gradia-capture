@@ -1,3 +1,4 @@
+import { gettext as _ } from 'resource:///org/gnome/shell/extensions/extension.js';
 import Cogl from 'gi://Cogl';
 import Gio from 'gi://Gio';
 import GLib from 'gi://GLib';
@@ -62,7 +63,7 @@ async function _writeBytesToFile(file, bytes) {
 
 async function _saveBytesToDir(dir, bytes, format) {
     const timestamp = GLib.DateTime.new_now_local().format('%Y-%m-%d %H-%M-%S');
-    const name = `Screenshot From ${timestamp}`;
+    const name = GLib.dgettext('gnome-shell', 'Screenshot From %s').format(timestamp);
 
     for (const suffix of _suffixes()) {
         const file = dir.get_child(`${name}${suffix}.${format}`);
@@ -157,7 +158,7 @@ async function _pickSaveLocationViaPortal(suggestedName) {
             'SaveFile',
             new GLib.Variant('(ssa{sv})', [
                 '',
-                'Save Screenshot As…',
+                _('Save Screenshot As…'),
                 {
                     handle_token: new GLib.Variant('s', handle_token),
                     current_name: new GLib.Variant('s', suggestedName),
@@ -178,7 +179,7 @@ async function _pickSaveLocationViaPortal(suggestedName) {
 
 async function _saveToUserChosenLocation(bytes, pixbuf, format = 'png') {
     const timestamp = GLib.DateTime.new_now_local().format('%Y-%m-%d %H-%M-%S');
-    const suggestedName = `Screenshot From ${timestamp}.${format}`;
+    const suggestedName = GLib.dgettext('gnome-shell', 'Screenshot From %s').format(timestamp) + `.${format}`;
 
     const chosenUri = await _pickSaveLocationViaPortal(suggestedName);
     if (!chosenUri)
@@ -236,7 +237,7 @@ async function _captureWindowComposite(windowEntries, cursor) {
 
 export async function captureAndStoreScreenshot(texture, geometry, scale, cursor, compositeFn, windowComposite = null, { copy = true, save = true, externalSave = false, format = 'png', playSound = true } = {}) {
     if (playSound)
-        global.display.get_sound_player().play_from_theme('screen-capture', 'Screenshot taken', null);
+        global.display.get_sound_player().play_from_theme('screen-capture', _('Screenshot taken'), null);
 
     let finalBytes, finalPixbuf, alreadyEncoded = false;
 

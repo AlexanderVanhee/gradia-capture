@@ -1,3 +1,4 @@
+import { gettext as _ } from 'resource:///org/gnome/shell/extensions/extension.js';
 import Clutter from 'gi://Clutter';
 import GLib from 'gi://GLib';
 import St from 'gi://St';
@@ -146,7 +147,7 @@ class ScreenshotToast {
             });
 
             const label = new St.Label({
-                text: 'Copied!',
+                text: _('Copied!'),
                 y_align: Clutter.ActorAlign.CENTER,
                 x_expand: true,
             });
