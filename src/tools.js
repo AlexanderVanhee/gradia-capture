@@ -1,3 +1,4 @@
+import { gettext as _ } from 'resource:///org/gnome/shell/extensions/extension.js';
 import Cairo from 'gi://cairo';
 import Pango from 'gi://Pango';
 import PangoCairo from 'gi://PangoCairo';
@@ -41,7 +42,7 @@ function standardHitTest(stroke, sx, sy) {
 export const TOOLS = [
     {
         id: 'select',
-        name: 'Crop',
+        get name() { return _('Crop'); },
         icon: 'icons/selection-opaque-3-symbolic.svg',
         keybindings: [Clutter.KEY_1, Clutter.KEY_ampersand, Clutter.KEY_q],
         isDrawing: false,
@@ -52,7 +53,7 @@ export const TOOLS = [
     },
     {
         id: 'drag',
-        name: 'Drag',
+        get name() { return _('Drag'); },
         icon: 'icons/pointer-primary-click-symbolic.svg',
         keybindings: [Clutter.KEY_2, Clutter.KEY_eacute, Clutter.KEY_d],
         isDrawing: false,
@@ -64,7 +65,7 @@ export const TOOLS = [
     },
     {
         id: 'freehand',
-        name: 'Freehand',
+        get name() { return _('Freehand'); },
         icon: 'document-edit-symbolic',
         keybindings: [Clutter.KEY_3, Clutter.KEY_quotedbl, Clutter.KEY_f],
         isDrawing: true,
@@ -84,7 +85,7 @@ export const TOOLS = [
     },
     {
         id: 'rectangle',
-        name: 'Rectangle',
+        get name() { return _('Rectangle'); },
         icon: 'icons/square-outline-thick-symbolic.svg',
         keybindings: [Clutter.KEY_4, Clutter.KEY_apostrophe, Clutter.KEY_r],
         isDrawing: true,
@@ -103,7 +104,7 @@ export const TOOLS = [
     },
     {
         id: 'solid-rectangle',
-        name: 'Solid Rectangle',
+        get name() { return _('Solid Rectangle'); },
         icon: 'icons/square-filled-symbolic.svg',
         keybindings: [Clutter.KEY_5, Clutter.KEY_parenleft, Clutter.KEY_b],
         isDrawing: true,
@@ -121,7 +122,7 @@ export const TOOLS = [
     },
     {
         id: 'highlighter',
-        name: 'Highlighter',
+        get name() { return _('Highlighter'); },
         icon: 'icons/marker-symbolic.svg',
         keybindings: [Clutter.KEY_6, Clutter.KEY_section, Clutter.KEY_h],
         isDrawing: true,
@@ -142,7 +143,7 @@ export const TOOLS = [
     },
     {
         id: 'arrow',
-        name: 'Arrow',
+        get name() { return _('Arrow'); },
         icon: 'icons/arrow1-top-right-symbolic.svg',
         keybindings: [Clutter.KEY_7, Clutter.KEY_egrave, Clutter.KEY_a],
         isDrawing: true,
@@ -173,7 +174,7 @@ export const TOOLS = [
     },
     {
         id: 'text',
-        name: 'Text',
+        get name() { return _('Text'); },
         icon: 'icons/text-insert2-symbolic.svg',
         keybindings: [Clutter.KEY_8, Clutter.KEY_exclam, Clutter.KEY_t],
         isDrawing: true,
@@ -227,7 +228,7 @@ export const TOOLS = [
     },
     {
         id: 'stamp',
-        name: 'Number Stamp',
+        get name() { return _('Number Stamp'); },
         icon: 'icons/one-circle-symbolic.svg',
         keybindings: [Clutter.KEY_9, Clutter.KEY_ccedilla, Clutter.KEY_n],
         isDrawing: true,

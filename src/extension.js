@@ -1,4 +1,4 @@
-import { Extension } from 'resource:///org/gnome/shell/extensions/extension.js';
+import { Extension, gettext as _ } from 'resource:///org/gnome/shell/extensions/extension.js';
 import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 import Clutter from 'gi://Clutter';
 import Cairo from 'gi://cairo';
@@ -1347,7 +1347,7 @@ export default class GradiaCompanion extends Extension {
             this._selectionClearer.patch(ui._areaSelector);
 
             this._selectionHintLabel = new St.Label({
-                text: 'Drag to Make a Selection',
+                text: _('Drag to Make a Selection'),
                 style_class: 'screenshot-ui-panel gradia-hint-label',
                 x_align: Clutter.ActorAlign.CENTER,
                 y_align: Clutter.ActorAlign.CENTER,
